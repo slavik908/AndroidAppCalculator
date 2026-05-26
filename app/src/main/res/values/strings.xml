@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">MyCalculator</string>
+    <string name="greeting">Hello, User! Choose the number of questions.</string>
+    <string name="tenQuestions">Easy: 10 questions</string>
+    <string name="thirtyQuestions">Normal: 30 questions</string>
+    <string name="sixtyQuestions">Hard: 60 questions</string>
+    <string name="question">10 + 5 = ?</string>
+    <string name="hint">Input your answer here:</string>
+    <string name="buttonAnswer">ANSWER</string>
+    <string name="correctAnswer">Yes, you are right!</string>
+    <string name="incorrectAnswer">Sorry, but your answer is wrong!</string>
+    <string name="buttonNext">Next question</string>
+    <string name="result">We finished! Now you can see your result:</string>
+    <string name="all_questions">All questions:</string>
+    <string name="right_answers">Right answers:</string>
+    <string name="wrong_answers">Wrong answers:</string>
+</resources>
